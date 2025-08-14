@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Kumbh Sans", sans-serif;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: hsl(185, 75%, 39%);
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.topback, .bottomback {
+    position: absolute;
+}
+
+.topback {
+    top: -50%;
+    left: -50%;
+}
+
+.bottomback {
+    bottom: -50%;
+    right: -50%;
+}
+
+.topback > img, .bottomback > img {
+    width: 1000px;
+    max-width: 150%;
+}
+
+/* Main Card */
+section {
+    width: 350px;
+    max-width: 90%;
+    background-color: #fff;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center; 
+    align-items: center; 
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+section > .img1 > img {
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+}
+
+section > .img2 > img {
+    border-radius: 50%;
+    border: 5px solid #fff;
+    margin-top: -50px;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+span {
+    opacity: .5;
+    font-weight: 400;
+}
+
+.city {
+    opacity: .5;
+}
+
+hr {
+    width: 100%;
+    opacity: .5;
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    padding: 20px 0;
+}
+
+.information {
+    text-align: center;
+}
+
+.num {
+    font-weight: 700;
+    font-size: 22px;
+    color: hsl(229, 23%, 23%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .topback {
+        top: -70%;
+        left: -70%;
+    }
+    .bottomback {
+        bottom: -70%;
+        right: -70%;
+    }
+}
+
+@media (max-width: 480px) {
+    section {
+        width: 300px;
+    }
+    .num {
+        font-size: 18px;
+    }
+}
